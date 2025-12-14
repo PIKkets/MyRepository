@@ -18,10 +18,15 @@ public class B {
         System.out.println("로봇의 팔을 회전했습니다. 각도: " + armAngle + "도");
     }
     
+    public void grabObject() {
+        System.out.println("로봇이 물체를 집었습니다! 🤖✋");
+    }
+    
     public static void main(String[] args) {
         B robot = new B();
-        System.out.println("=== 로봇 팔 제어 ===");
+        System.out.println("=== Bob 브랜치: 로봇 팔 제어 ===");
         robot.raiseArm();
+        robot.grabObject();
         robot.rotateArm(45);
         robot.lowerArm();
     }
